@@ -1,0 +1,16 @@
+{
+  "name": "live-key-moments-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc -p tsconfig.json && node --test 'src/**/*.test.ts'"
+  },
+  "dependencies": {
+    "@caprid/relay": "0.8.0",
+    "@caprid/relay-quic": "0.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "^7.0.2"
+  }
+}

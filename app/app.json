@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Live Key Moments",
+    "slug": "live-key-moments",
+    "scheme": "live-key-moments",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.mux.livekeymoments",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "android": {
+      "package": "com.mux.livekeymoments",
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-font",
+      "expo-dev-client",
+      [
+        "@mux/mux-react-native-player/plugin",
+        {
+          "enablePictureInPicture": false
+        }
+      ]
+    ]
+  }
+}

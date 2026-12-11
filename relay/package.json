@@ -1,0 +1,17 @@
+{
+  "name": "live-key-moments-relay",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit -p tsconfig.json && node --test 'src/**/*.test.ts'"
+  },
+  "dependencies": {
+    "@caprid/moq-media": "0.8.0",
+    "@caprid/relay": "0.8.0",
+    "@caprid/relay-quic": "0.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "^7.0.2"
+  }
+}

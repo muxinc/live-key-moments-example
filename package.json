@@ -1,0 +1,12 @@
+{
+  "name": "live-key-moments",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc -p tsconfig.json && node --test 'shared/**/*.test.ts'"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "^7.0.2"
+  }
+}

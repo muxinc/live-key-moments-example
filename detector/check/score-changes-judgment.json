@@ -1,0 +1,23 @@
+{
+  "note": "Score changes in the 600 s judgment file (4140 s into the game), read by eye from before and after crops of the score bar. t is the first still showing the new score; 47 is the first bar after a graphic that hid the change from 100 to 102.",
+  "changes": [
+    { "t": 15, "score": "LAL 97 to 100" },
+    { "t": 47, "score": "LAL 100 to 102, shown when the bar came back" },
+    { "t": 110, "score": "LAL 102 to 103" },
+    { "t": 126, "score": "LAL 103 to 104" },
+    { "t": 139, "score": "GS 94 to 96" },
+    { "t": 167, "score": "GS 96 to 99" },
+    { "t": 190, "score": "LAL 104 to 107" },
+    { "t": 274, "score": "GS 99 to 100" },
+    { "t": 299, "score": "LAL 107 to 109" },
+    { "t": 316, "score": "GS 100 to 102" },
+    { "t": 355, "score": "GS 102 to 105, a 3 animation on the first still" },
+    { "t": 389, "score": "GS 105 to 107" },
+    { "t": 452, "score": "LAL 109 to 110" },
+    { "t": 469, "score": "LAL 110 to 111" },
+    { "t": 503, "score": "GS 107 to 110" },
+    { "t": 554, "score": "LAL 111 to 112" },
+    { "t": 575, "score": "LAL 112 to 113" },
+    { "t": 583, "score": "GS 110 to 113" }
+  ]
+}

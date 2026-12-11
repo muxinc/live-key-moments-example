@@ -1,0 +1,44 @@
+# Secrets never go in git. Keep .env.example, with names and no values.
+.env
+.env.*
+!.env.example
+
+node_modules/
+.expo/
+.DS_Store
+*.log
+
+# Stream keys from scripts/mux-test-stream.mjs, and the backend state per game.
+.secrets/
+backend/state/
+
+# Claude Code settings for one machine.
+.claude/
+
+# What the proof scripts write, and the test pattern they push.
+docs/proofs/state.json
+docs/proofs/*.log
+docs/media/
+
+# Screenshots of the test broadcast. They hold frames of footage this project
+# doesn't own, so they stay out of git.
+docs/proofs/android-*.png
+docs/proofs/chain-*.png
+
+# Recordings and key files never go in git either.
+*.mp4
+*.mov
+*.mkv
+*.flv
+*.pem
+*.key
+*.p8
+*.p12
+
+# Working notes from building this project: briefs and prompts written for
+# coding agents, and the task log. They stay on the machine that wrote them.
+docs/brief.md
+docs/lead-prompt.md
+docs/children/
+docs/tasks.md
+docs/player-live-key-moments-prompt.md
